@@ -1,0 +1,45 @@
+# Employee Management System
+
+Spring Boot 4.1 (Java 17+), Spring Data JPA, Bean Validation, H2 / MySQL, HTML + Bootstrap + JS.
+
+## Run in Spring Tools for Eclipse
+1. Unzip the project.
+2. File > Import > Maven > Existing Maven Projects > select the `employee-management-system` folder.
+3. Wait for Maven to download dependencies (internet needed the first time).
+4. Right-click the project > Run As > Spring Boot App.
+5. Open http://localhost:8080 (Bootstrap loads from a CDN, so stay online).
+
+Command line alternative (needs Maven installed): `mvn spring-boot:run`
+
+## Database
+- Default: H2 file database in `./data`. Console: http://localhost:8080/h2-console,
+  JDBC URL `jdbc:h2:file:./data/empdb`, user `sa`, empty password.
+- MySQL: edit `application-mysql.properties`, then set the active profile to `mysql`
+  (Run Configurations > Spring Boot > Profile).
+
+## REST API
+| Method | URL | Success |
+|---|---|---|
+| POST | /api/v1/employees | 201 |
+| GET | /api/v1/employees | 200 |
+| GET | /api/v1/employees/{empNo} | 200 |
+| PUT | /api/v1/employees/{empNo} | 200 |
+| DELETE | /api/v1/employees/{empNo} | 204 |
+| GET | /api/v1/employees/reports/prefix?letter=A | 200 |
+| GET | /api/v1/employees/reports/experience?years=5 | 200 |
+| GET | /api/v1/employees/reports/salary?minSalary=50000 | 200 |
+
+Errors: 400 for invalid input, 404 for an unknown empNo.
+
+Sample body:
+
+    {"empName": "Asha", "doj": "2021-04-01", "gender": "FEMALE", "bsalary": 50000}
+
+## Structure
+`controller` > `service` > `repository` > `entity`, with `dto`, `exception` and `config`.
+The frontend is in `src/main/resources/static`.
+
+## Notes
+- Experience report: returns employees whose DoJ is strictly before today minus N years
+  (`findByDojBefore`), so someone joining exactly N years ago today is not included.
+- Sample rows are added when the table is empty; set `app.seed-data=false` to disable.
