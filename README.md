@@ -43,3 +43,24 @@ The frontend is in `src/main/resources/static`.
 - Experience report: returns employees whose DoJ is strictly before today minus N years
   (`findByDojBefore`), so someone joining exactly N years ago today is not included.
 - Sample rows are added when the table is empty; set `app.seed-data=false` to disable.
+
+
+H2 database :  https://github.com/Ashwinkk040/Employee-Management-System/blob/main/Screenshot%202026-11-30%20223611.png
+
+Dashboard :  https://github.com/Ashwinkk040/Employee-Management-System/blob/main/Screenshot%202026-11-30%20223642.png
+
+Add Employee : https://github.com/Ashwinkk040/Employee-Management-System/blob/main/Screenshot%202026-11-30%20223654.png
+
+Edit Employee : https://github.com/Ashwinkk040/Employee-Management-System/blob/main/Screenshot%202026-11-30%20223719.png
+
+Delete Employee : https://github.com/Ashwinkk040/Employee-Management-System/blob/main/Screenshot%202026-11-30%20223734.png
+
+Employee list : https://github.com/Ashwinkk040/Employee-Management-System/blob/main/Screenshot%202026-11-30%20223750.png
+
+Search by ID : https://github.com/Ashwinkk040/Employee-Management-System/blob/main/Screenshot%202026-11-30%20223803.png
+
+Prefix : https://github.com/Ashwinkk040/Employee-Management-System/blob/main/Screenshot%202026-11-30%20223819.png
+
+Experience : https://github.com/Ashwinkk040/Employee-Management-System/blob/main/Screenshot%202026-11-30%20223831.png
+
+Min Salary : https://github.com/Ashwinkk040/Employee-Management-System/blob/main/Screenshot%202026-11-30%20223947.png
