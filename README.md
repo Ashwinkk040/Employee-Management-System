@@ -64,3 +64,37 @@ Prefix : https://github.com/Ashwinkk040/Employee-Management-System/blob/main/Scr
 Experience : https://github.com/Ashwinkk040/Employee-Management-System/blob/main/Screenshot%202026-11-30%20223831.png
 
 Min Salary : https://github.com/Ashwinkk040/Employee-Management-System/blob/main/Screenshot%202026-11-30%20223947.png
+
+
+## Project Screenshots
+
+### 1. H2 Database
+![H2 Database](https://github.com/Ashwinkk040/Employee-Management-System/blob/main/Screenshot%202026-11-30%20223611.png)
+
+### 2. Dashboard
+![Dashboard](https://github.com/Ashwinkk040/Employee-Management-System/blob/main/Screenshot%202026-11-30%20223642.png)
+
+### 3. Add Employee
+![Add Employee](https://github.com/Ashwinkk040/Employee-Management-System/blob/main/Screenshot%202026-11-30%20223654.png)
+
+### 4. Edit Employee
+![Edit Employee](https://github.com/Ashwinkk040/Employee-Management-System/blob/main/Screenshot%202026-11-30%20223719.png)
+
+### 5. Delete Employee
+![Delete Employee](https://github.com/Ashwinkk040/Employee-Management-System/blob/main/Screenshot%202026-11-30%20223734.png)
+
+### 6. Employee List
+![Employee List](https://github.com/Ashwinkk040/Employee-Management-System/blob/main/Screenshot%202026-11-30%20223750.png)
+
+### 7. Search by ID
+![Search by ID](https://github.com/Ashwinkk040/Employee-Management-System/blob/main/Screenshot%202026-11-30%20223803.png)
+
+### 8. Search by Prefix
+![Prefix Search](https://github.com/Ashwinkk040/Employee-Management-System/blob/main/Screenshot%202026-11-30%20223819.png)
+
+### 9. Experience Report
+![Experience Report](https://github.com/Ashwinkk040/Employee-Management-System/blob/main/Screenshot%202026-11-30%20223831.png)
+
+### 10. Minimum Salary Report
+![Minimum Salary](https://github.com/Ashwinkk040/Employee-Management-System/blob/main/Screenshot%202026-11-30%20223947.png)
+
