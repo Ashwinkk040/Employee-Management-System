@@ -79,7 +79,7 @@ function openForm(emp) {
     $('empName').value = emp?.empName ?? '';
     $('doj').value = emp?.doj ?? '';
     $('doj').max = today();
-    $('gender').value = emp?.gender ?? '';
+        document.querySelectorAll('input[name="gender"]').forEach(r => r.checked = (r.value === emp?.gender));
     $('bsalary').value = emp?.bsalary ?? '';
     modal.show();
 }
@@ -90,7 +90,7 @@ async function save(event) {
     const data = {
         empName: $('empName').value.trim(),
         doj: $('doj').value,
-        gender: $('gender').value,
+                gender: document.querySelector('input[name="gender"]:checked')?.value,
         bsalary: Number($('bsalary').value)
     };
     try {
@@ -126,7 +126,13 @@ function report(formId, inputId, path, param, title) {
         load(`${API}/reports/${path}?${query}`, `${title} ${value}`);
     });
 }
-
+// Name accepts only letters (a-z, A-Z): bad keys are blocked as typed, and pasted/dropped text is cleaned
+$('empName').addEventListener('keypress', event => {
+    if (!/^[A-Za-z]$/.test(event.key)) event.preventDefault();
+});
+$('empName').addEventListener('input', event => {
+    event.target.value = event.target.value.replace(/[^A-Za-z]/g, '');
+});
 $('addBtn').addEventListener('click', () => openForm());
 $('employeeForm').addEventListener('submit', save);
 $('showAllBtn').addEventListener('click', () => load(API, 'All employees'));

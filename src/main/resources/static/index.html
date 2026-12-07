@@ -77,15 +77,21 @@
                     <label class="form-label" for="doj">Date of joining</label>
                     <input type="date" class="form-control" id="doj" required>
                 </div>
-                <div class="mb-3">
-                    <label class="form-label" for="gender">Gender</label>
-                    <select class="form-select" id="gender" required>
-                        <option value="">Select...</option>
-                        <option value="MALE">Male</option>
-                        <option value="FEMALE">Female</option>
-                        <option value="OTHER">Other</option>
-                    </select>
-                </div>
+				<div class="mb-3">
+				    <label class="form-label d-block">Gender</label>
+				    <div class="form-check form-check-inline">
+				        <input class="form-check-input" type="radio" name="gender" id="genderMale" value="MALE" required>
+				        <label class="form-check-label" for="genderMale">Male</label>
+				    </div>
+				    <div class="form-check form-check-inline">
+				        <input class="form-check-input" type="radio" name="gender" id="genderFemale" value="FEMALE">
+				        <label class="form-check-label" for="genderFemale">Female</label>
+				    </div>
+				    <div class="form-check form-check-inline">
+				        <input class="form-check-input" type="radio" name="gender" id="genderOther" value="OTHER">
+				        <label class="form-check-label" for="genderOther">Other</label>
+				    </div>
+				</div>
                 <div class="mb-3">
                     <label class="form-label" for="bsalary">Basic salary</label>
                     <input type="number" class="form-control" id="bsalary" min="0.01" step="0.01" required>

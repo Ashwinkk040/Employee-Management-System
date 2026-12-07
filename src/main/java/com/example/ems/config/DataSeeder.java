@@ -23,10 +23,10 @@ public class DataSeeder {
         return args -> {
             if (repository.count() == 0) {
                 repository.saveAll(List.of(
-                        new Employee("Anita Rao", LocalDate.of(2018, 6, 12), Gender.FEMALE, new BigDecimal("65000")),
-                        new Employee("Arjun Shetty", LocalDate.of(2022, 1, 3), Gender.MALE, new BigDecimal("42000")),
-                        new Employee("Bhavana K", LocalDate.of(2015, 9, 21), Gender.FEMALE, new BigDecimal("88000")),
-                        new Employee("Rahul Nair", LocalDate.of(2025, 7, 15), Gender.MALE, new BigDecimal("30000"))));
+                        new Employee("Anita", LocalDate.of(2018, 6, 12), Gender.FEMALE, new BigDecimal("65000")),
+                        new Employee("Arjun", LocalDate.of(2022, 1, 3), Gender.MALE, new BigDecimal("42000")),
+                        new Employee("Bhavana", LocalDate.of(2015, 9, 21), Gender.FEMALE, new BigDecimal("88000")),
+                        new Employee("Rahul", LocalDate.of(2025, 7, 15), Gender.MALE, new BigDecimal("30000"))));
             }
         };
     }
